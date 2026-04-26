@@ -1,0 +1,11 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Third-party asset packs — kept local only.
+# - isoverse_medieval: paid premium pack from itch.io (no redistribution)
+# - adventurer: free pack with "no redistribution as game asset" clause
+# - animals: third-party pack, treat the same way
+/assets/adventurer/
+/assets/animals/
+/assets/isoverse_medieval/
