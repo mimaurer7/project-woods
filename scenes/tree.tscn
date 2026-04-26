@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://btree0000001"]
+
+[ext_resource type="Script" uid="uid://ds6e2gvs5nrmb" path="res://scripts/tree.gd" id="1_treescript"]
+
+[node name="Tree" type="StaticBody2D" unique_id=1736155971]
+y_sort_enabled = true
+script = ExtResource("1_treescript")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=46621052]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1422354933]
+disabled = true
